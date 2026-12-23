@@ -20,23 +20,11 @@
 > [!IMPORTANT]
 > **Fork notice: build fix for newer kernels**
 > This is an unofficial fork of [PXDiv/Div-Acer-Manager-Max](https://github.com/PXDiv/Div-Acer-Manager-Max).
-> It only adds a fix for the driver build error on newer kernels:
+> If the driver fails to build on a recent kernel with `error: implicit declaration of function 'strncpy'`, download the patched build from **[this fork's Releases page](https://github.com/<your-username>/<your-fork-name>/releases)** instead of the original release, then follow the normal installation steps below.
 >
-> `error: implicit declaration of function 'strncpy'`
+> The only change is that three `strncpy()` calls in `Linuwu-Sense/src/linuwu_sense.c` are replaced with `strscpy()`.
 >
-> The three `strncpy()` calls in `Linuwu-Sense/src/linuwu_sense.c` are replaced with `strscpy()`. Nothing else is changed.
->
-> **Tested on:** Acer Nitro ANV15-51, Fedora Linux 45 (KDE), kernel `7.3.9-300.fc45`, December 2026.
-> It may work on other setups but I haven't tested them.
->
-> **How to use it:** clone this fork instead of downloading a release from the original project, since the original releases still contain the unpatched driver:
->
-> ```bash
-> git clone https://github.com/raviganesh8/Div-Acer-Manager-Max.git
-> cd Div-Acer-Manager-Max
-> chmod +x setup.sh
-> ./setup.sh
-> ```
+> **Tested on:** Acer Nitro ANV15-51, Fedora Linux 45 (KDE), kernel `7.3.9-300.fc45`, December 2026. Other setups are untested.
 >
 > I'm not the original author, and this comes with no warranty. All credit goes to [PXDiv](https://github.com/PXDiv) and the [Linuwu Sense](https://github.com/0x7375646F/Linuwu-Sense) developers.
 

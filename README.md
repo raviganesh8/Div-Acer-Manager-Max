@@ -20,7 +20,7 @@
 > [!IMPORTANT]
 > **Fork notice: build fix for newer kernels**
 > This is an unofficial fork of [PXDiv/Div-Acer-Manager-Max](https://github.com/PXDiv/Div-Acer-Manager-Max).
-> If the driver fails to build on a recent kernel with `error: implicit declaration of function 'strncpy'`, download the patched build from **[this fork's Releases page](https://github.com/<your-username>/<your-fork-name>/releases)** instead of the original release, then follow the normal installation steps below.
+> If the driver fails to build on a recent kernel with `error: implicit declaration of function 'strncpy'`, download the patched build from **[this fork's Releases page](https://github.com/raviganesh8/Div-Acer-Manager-Max/releases)** instead of the original release, then follow the normal installation steps below.
 >
 > The only change is that three `strncpy()` calls in `Linuwu-Sense/src/linuwu_sense.c` are replaced with `strscpy()`.
 >

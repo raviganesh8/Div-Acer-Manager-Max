@@ -17,6 +17,17 @@
 ⭐ Please star this repository to show support. It motivates me to make the project better for everyone
 </h4>  
 
+> [!IMPORTANT]
+> **Fork notice: build fix for newer kernels**
+> This is an unofficial fork of [PXDiv/Div-Acer-Manager-Max](https://github.com/PXDiv/Div-Acer-Manager-Max).
+> If the driver fails to build on a recent kernel with `error: implicit declaration of function 'strncpy'`, download the patched build from **[this fork's Releases page](https://github.com/raviganesh8/Div-Acer-Manager-Max/releases)** instead of the original release, then follow the normal installation steps below.
+>
+> The only change is that three `strncpy()` calls in `Linuwu-Sense/src/linuwu_sense.c` are replaced with `strscpy()`.
+>
+> **Tested on:** Acer Nitro ANV15-51, Fedora Linux 45 (KDE), kernel `7.3.9-300.fc45`, December 2026. Other setups are untested.
+>
+> I'm not the original author, and this comes with no warranty. All credit goes to [PXDiv](https://github.com/PXDiv) and the [Linuwu Sense](https://github.com/0x7375646F/Linuwu-Sense) developers.
+
 ## ✨ Features
 
 ### ✅ Fully Implemented
@@ -61,13 +72,13 @@
 
 ## 🧭 Compatibility
 
-Check your device's compatibility here: [Compatibility List](https://github.com/PXDiv/Div-Acer-Manager-Max/blob/main/Compatibility.md)
+Check your device's compatibility here: [Compatibility List](https://github.com/raviganesh8/Div-Acer-Manager-Max/blob/main/Compatibility.md)
 
 > Even if not here, DAMX will still work on most devices. Please file a issue on Linuwu-sense page (it will be ignored here)
 
 ## 🖥️ DAMX Installation Guide
 
-1. Download the latest release from the **[Releases](https://github.com/PXDiv/Div-Acer-Manager-Max/releases)** section.
+1. Download the latest release from the **[Releases](https://github.com/raviganesh8/Div-Acer-Manager-Max/releases)** section.
 
 2. Extract the downloaded package.
 
